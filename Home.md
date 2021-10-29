@@ -90,3 +90,7 @@ Money for users</td>
 
 [Gantt chart](https://we.tl/t-UYne5vTm80)
 [Our Gantt chart](https://github.com/Kiyuira/Kirito/blob/master/Agile%20Gantt%20chart%2018.pdf)
+
+#Risk register
+
+[Risk register](https://we.tl/t-djrF7JzjWW)
