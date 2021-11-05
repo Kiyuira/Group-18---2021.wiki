@@ -2,10 +2,18 @@
 
 ## Introduction
 This is our agile project , our group is (no.18)
-·Chailyn
-·Jennifer
-·Jessica
-·Tina
+
+
+·**Chailyn**
+
+
+·**Jennifer**
+
+
+·**Jessica**
+
+
+·**Tina**
 
 ## Stakeholder register
 
