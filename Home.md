@@ -31,6 +31,7 @@ This is our agile project , our group is (no.18)
 
 ## Resource list
 
+
 <table>
    <tr>
         <td colspan="2">Deliverable</td>
@@ -100,6 +101,11 @@ Money for users</td>
 
 # Meeting reports
 
+[Progress Report - due Week 3](https://we.tl/t-FbEVbmTsYL)
+
+[Progress Report - due Week 5](https://we.tl/t-RrDk06Uzn4)
+
+[Progress Report - due Week 7](https://we.tl/t-xHAKzYZYuk)
 
 # Gantt chart
 
