@@ -1,4 +1,6 @@
-# Welcome to the Kirito wiki!
+# Welcome to the group 18 wiki!
+
+[Welcome file](https://zyu.eit.ac.nz/pluginfile.php/2568/mod_forum/post/526/Welcome%20file.md)
 
 ## Introduction
 This is our agile project , our group is (no.18)
@@ -17,9 +19,15 @@ This is our agile project , our group is (no.18)
 
 ## Stakeholder register
 
+[Stakeholder register](https://we.tl/t-W4j4YIpKKW)
 
 ## Persona
 
+[Persona1](https://i.loli.net/2021/09/24/D8esirHzUoRxMn4.png)
+
+[Persona2](https://i.loli.net/2021/09/24/HDt8UpXAKBh1qlW.png)
+
+[Persona3](https://i.loli.net/2021/09/24/pPGLlUZRTJ5YzOA.png)
 
 ## Resource list
 
@@ -93,7 +101,6 @@ Money for users</td>
 # Meeting reports
 
 
-
 # Gantt chart
 
 [Gantt chart](https://we.tl/t-UYne5vTm80)
@@ -104,6 +111,8 @@ Money for users</td>
 [Risk register](https://we.tl/t-djrF7JzjWW)
 
 # User Acceptance Testing template
+
+[UAT](https://we.tl/t-A7ciT60qPM)
 
 |When: 04/11/2021 14:30 PM|  |Who: Group 18|Application: BMM||
 |------|-----|-----|------|-----|
