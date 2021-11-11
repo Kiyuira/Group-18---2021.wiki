@@ -109,9 +109,9 @@ Money for users</td>
 
 # Gantt chart
 
-[Gantt chart](https://we.tl/t-UYne5vTm80)
+[Gantt chart](https://we.tl/t-1sqEfn6ME8)
 
-[Our Gantt chart](https://github.com/Kiyuira/Kirito/blob/master/Agile%20Gantt%20chart%2018.pdf)
+[Our Gantt chart](https://we.tl/t-luKuvNSJ4g)
 
 ## Risk register
 
