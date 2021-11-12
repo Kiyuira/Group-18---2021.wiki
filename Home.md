@@ -28,14 +28,6 @@ This is our agile project , our group is (no.18)
 
 [Persona3](https://i.loli.net/2021/09/24/pPGLlUZRTJ5YzOA.png)
 
-# Group Meeting Report Template
-
-[Group Meeting Report Template Iteration 1](https://we.tl/t-ihN7R0hqVQ)
-
-[Group Meeting Report Template Iteration 2](https://we.tl/t-a9wMbECjJ9)
-
-[Group Meeting Report Template Iteration 3](https://we.tl/t-SsY3yD0UGx)
-
 ## Resource list
 
 
@@ -108,11 +100,11 @@ Money for users</td>
 
 # Meeting reports
 
-[Progress Report - due Week 3](https://we.tl/t-FbEVbmTsYL)
+[Group Meeting Report Template Iteration 1](https://we.tl/t-ihN7R0hqVQ)
 
-[Progress Report - due Week 5](https://we.tl/t-RrDk06Uzn4)
+[Group Meeting Report Template Iteration 2](https://we.tl/t-a9wMbECjJ9)
 
-[Progress Report - due Week 7](https://we.tl/t-xHAKzYZYuk)
+[Group Meeting Report Template Iteration 3](https://we.tl/t-SsY3yD0UGx)
 
 # Gantt chart
 
