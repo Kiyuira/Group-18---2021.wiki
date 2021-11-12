@@ -1,6 +1,5 @@
 # Welcome to the group 18 wiki!
 
-[Welcome file](https://zyu.eit.ac.nz/pluginfile.php/2568/mod_forum/post/526/Welcome%20file.md)
 
 ## Introduction
 This is our agile project , our group is (no.18)
