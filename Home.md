@@ -126,15 +126,6 @@ Money for users</td>
 |ID|Scenario Title|Scenario Title|Scenario|Remarks|------|-----|-----|------|-----|
 |1| Startup page |Pass|When the icon is clicked, the BBM application starts.|If there is no login, the user login screen is displayed and the user enters the account password.|
 |2|Startup page notification|Pass|When the BMM application runs, a notification pops up asking the user to grant permissions. |Ask whether to authorize identity information, access contacts, and receive app messages.|
-|4|||||
-|5|||||
-|6|||||
-|7|||||
-|8|||||
-|9|||||
-|10|||||
-|11|||||
-|12|||||
-|13|||||
-|14|||||
-|15|||||
+|4|The picture can ba displayed normally|pass|our picture goes well and it appears finally |some details should be improved |
+|5|The web page is displayed|Fail|something goes wrong and the link is expired|something limited and need to correct|
+|6|The button operate nomally|pass|the file can be opened normally|it should be more sussessful|
