@@ -18,7 +18,12 @@ This is our agile project , our group is (no.18)
 
 ## Stakeholder register
 
-[Stakeholder register](https://we.tl/t-W4j4YIpKKW)
+|  name   | title | role  | power | interest | requirements | cummunication |
+|---------|-------|-------|-------|----------|--------------|---------------|
+|Jessica |CEO    |Sponsor| H     |H   |Preside over the affairs of the company|Weekly via email and WeChat|
+|Tina   |General Manager|Sponsor|H|H|Human Resource Manger Certificate|Weekly via email and WeChat|
+|Jennifer|Accountant|AE|H|L|Calculate company turnovery|E-mail and WeCha|
+|Chailyn|General Managert| | H| L|Executive Board Resolution |Weekly meetings and WeChat|
 
 ## Persona
 
