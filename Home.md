@@ -115,7 +115,7 @@ Money for users</td>
 
 [Gantt chart](https://we.tl/t-1sqEfn6ME8)
 
-[Our Gantt chart](https://we.tl/t-luKuvNSJ4g)
+[Our Gantt chart](https://we.tl/t-Gtb8s7yXeB)
 
 ## Risk register
 
