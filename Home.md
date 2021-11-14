@@ -27,11 +27,11 @@ This is our agile project , our group is (no.18)
 
 ## Persona
 
-[Persona1](https://i.loli.net/2021/09/24/D8esirHzUoRxMn4.png)
+[Persona1](https://we.tl/t-Dy9ev9swLP)
 
-[Persona2](https://i.loli.net/2021/09/24/HDt8UpXAKBh1qlW.png)
+[Persona2](https://we.tl/t-iFUxSjxzTL)
 
-[Persona3](https://i.loli.net/2021/09/24/pPGLlUZRTJ5YzOA.png)
+[Persona3](https://we.tl/t-9KypHRlg6R)
 
 ## Resource list
 
